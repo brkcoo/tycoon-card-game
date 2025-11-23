@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="player.js" type="module"></script>
+  </head>
+  <body>
+    <div class="status-container">
+      <p id="status-update"></p>
+      <div id="play-area">
+
+      </div>
+    </div>
+    <form id="play-form" aria-label="Play cards form">
+      <div id="cards-grid" class="cards-grid" role="list"></div>
+
+      <div class="form-row">
+        <button type="submit" id="submit-btn" class="btn">Submit Play</button>
+        <button type="button" id="cancel-btn" class="btn secondary">
+          Clear
+        </button>
+      </div>
+    </form>
+  </body>
+</html>
